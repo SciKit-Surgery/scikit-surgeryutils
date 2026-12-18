@@ -1,0 +1,17 @@
+{
+    "method": "charuco_plus_chessboard",
+    "dictionary": "DICT_4X4_250",
+    "charuco squares": [19, 26],
+    "charuco square size in mm": 5,
+    "charuco marker size in mm": 4,
+    "charuco start id": 0,
+    "legacy pattern": true,
+    "use chessboard inset": true,
+    "chessboard squares": [9, 14],
+    "chessboard square size in mm": 3,
+    "chessboard id offset": 500,
+    "error if no chessboard": false,
+    "error if no charuco": false,
+    "minimum number of points": 50,
+    "minimum number of views": 5
+}

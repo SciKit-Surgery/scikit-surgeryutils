@@ -55,6 +55,7 @@ Open a terminal, load your virtual environment and run the application as `pytho
 * sksurgerytextoverlay.py - VTK text overlay demo.
 * sksurgerytransformpolydata.py - Read a surface mesh (.vtk,.vtp,.stl,.ply file), transform by 4x4 matrix and write as .vtk.
 * sksurgerystereorenderer.py - Reads a set of meshes, overlays on stereo video. `Documentation <stereo_renderer_demo.rst>`_.
+* sksurgerystereocalibration.py - Calibrates a stereo camera from matching folders of left and right images, using a chessboard or ChArUco+chessboard pattern. No GUI.
 
 .. features-end
 

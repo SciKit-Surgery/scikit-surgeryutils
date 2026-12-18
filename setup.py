@@ -73,6 +73,7 @@ setup(
             'sksurgeryvideocalibrationchecker=sksurgeryutils.ui.sksurgeryvideocalibrationchecker_command_line:main',
             'sksurgeryrenderoverlay=sksurgeryutils.ui.sksurgeryrenderoverlay_command_line:main',
             'sksurgerystereorenderer=sksurgeryutils.ui.sksurgerystereorenderer_command_line:main',
+            'sksurgerystereocalibration=sksurgeryutils.ui.sksurgerystereocalibration_command_line:main',
         ],
     },
 )
